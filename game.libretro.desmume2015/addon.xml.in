@@ -24,6 +24,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Nintendo - DS (DeSmuME 2015)</summary>
 		<summary lang="cs_CZ">Nintendo - DS (DeSmuME 2015)</summary>
 		<summary lang="da_DK">Nintendo - DS (DeSmuME 2015)</summary>
 		<summary lang="en_GB">Nintendo - DS (DeSmuME 2015)</summary>
@@ -33,6 +34,7 @@
 		<summary lang="ru_RU">Nintendo — DS (DeSmuME 2015)</summary>
 		<summary lang="sv_SE">Nintendo - DS (DeSmuME 2015)</summary>
 		<summary lang="zh_CN">任天堂 - DS (DeSmuME 2015)</summary>
+		<description lang="ca_ES">Un port de DeSmuME a libretro basat en el SVN de DeSmuME, cap al 2015.</description>
 		<description lang="cs_CZ">Port DeSmuME pro libretro založený na DeSmuME SVN přibližně z roku 2015.</description>
 		<description lang="da_DK">En port af DeSmuME til libretro baseret på DeSmuME SVN, cirka 2015.</description>
 		<description lang="de_DE">Eine Portierung von DeSmuME nach libretro basierend auf DeSmuME SVN, etwa 2015.</description>
